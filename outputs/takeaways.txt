@@ -1,0 +1,12 @@
+PROJECT 02 — DATA VISUALIZATION WITH MATPLOTLIB & SEABORN
+Dataset: Seaborn Tips dataset
+Rows analysed: 244
+
+CHART TAKEAWAYS
+1. Histogram: The median total bill is $17.80; the histogram shows how bill amounts are distributed.
+2. Box plot: Sun has the highest average tip in this dataset ($3.26); distributions overlap, so this is descriptive rather than proof of cause.
+3. Scatter plot: Total bill and tip have a positive correlation of 0.68; larger bills generally tend to be associated with larger tips.
+4. Correlation heatmap: The strongest positive relationship among the numeric columns is identified by comparing the annotated correlation values.
+
+INTERPRETATION NOTE
+Correlation describes association, not causation. The dataset represents recorded restaurant bills and should not be treated as a universal rule about tipping.
